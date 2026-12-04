@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['arm-fy2027q2-earnings']={
+  tk:"ARM",
+  g:["半導體"],
+  nm:{"zh": "Arm", "en": "Arm"},
+  q:"2026 Q3",
+  rev:"+27%",
+  t:"win",
+  opm:"44.2%",
+  eps:"$0.52",
+  eg:"non-GAAP",
+  fcf:"$110M",
+  fcfm:"7.6%",
+  pe:"—",
+  tone:"neu",
+  gd:null,
+  v:{"zh": "授權帶動營收超越指引，版稅季減，單季自由現金流也從上季高點回落。", "en": "Licensing lifted revenue above guidance, while royalties fell sequentially and free cash flow retreated from Q1’s high."},
+  o:{"zh": "FY2027 Q3 營收 $1.54B ±$50M，中值約年增 24%；調整後稀釋 EPS $0.56 ±$0.04。法說預期授權與其他收入年增略逾 50%，首批 AGI CPU 商用交付仍預計 FY2027 Q4。", "en": "FY2027 Q3 guidance is $1.54B ±$50M revenue, about 24% YoY at midpoint, and adjusted diluted EPS of $0.56 ±$0.04. Management expects just over 50% growth in license and other revenue and initial commercial AGI CPU deliveries in FY2027 Q4."},
+  watch:[{"s": "hit", "zh": "營收 $1.443B，高於原指引 $1.33–1.43B。", "en": "Revenue of $1.443B exceeded the $1.33–1.43B guide."}, {"s": "mid", "zh": "本季版稅年增 8%，前季筆記的全年版稅增速門檻仍待全年揭曉。", "en": "Royalties grew 8% YoY in Q2. The prior full-year royalty test remains open."}, {"s": "hit", "zh": "調整後營益率 44.2%，高於 40% 門檻。", "en": "Adjusted operating margin of 44.2% exceeded the 40% threshold."}],
+  next:{"zh": ["FY2027 Q3 營收能否達 $1.49B、調整後 EPS 能否達 $0.52？", "版稅能否優於本季 8% 年增？", "FY2027 Q4 是否有首批 AGI CPU 商用交付的可驗證紀錄？"], "en": ["Can FY2027 Q3 sales reach $1.49B and adjusted EPS reach $0.52?", "Does royalty growth improve from 8% YoY?", "Do verifiable initial AGI CPU commercial deliveries occur in FY2027 Q4?"]}
+};

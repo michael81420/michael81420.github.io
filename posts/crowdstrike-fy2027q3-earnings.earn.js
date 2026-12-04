@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['crowdstrike-fy2027q3-earnings']={
+  tk:"CRWD",
+  g:["雲端", "軟體"],
+  nm:{"zh": "CrowdStrike", "en": "CrowdStrike"},
+  q:"2026 Q3",
+  rev:"+28%",
+  t:"win",
+  opm:"26%",
+  eps:"$0.34",
+  eg:"non-GAAP",
+  fcf:"$474.4M",
+  fcfm:"30.0%",
+  pe:"—",
+  tone:"bull",
+  gd:1,
+  v:{"zh": "新增 ARR 與現金流同步改善。季後宣布全股票收購 Zscaler，後續要看審查和每股現金流。", "en": "Net new ARR and cash flow improved together. The post-quarter all-stock Zscaler deal puts approvals and cash flow per share in focus."},
+  o:{"zh": "Q4 營收 $1.638–1.644B、調整後 EPS $0.36；FY27 營收指引上修至 $6.078–6.084B，新增 ARR 全年成長中值約 45%（前次 34%）。財測以 CrowdStrike 單體為準。", "en": "Q4 guidance is $1.638–1.644B in revenue and $0.36 adjusted EPS. FY27 revenue guidance rose to $6.078–6.084B, while full-year net new ARR growth guidance rose to about 45% at midpoint from 34%. Guidance excludes the acquisition."},
+  watch:[{"s": "hit", "zh": "新增 ARR 年增由 51% 加速至 58%。", "en": "Net new ARR growth accelerated from 51% to 58%."}, {"s": "hit", "zh": "調整後營益率由 25% 升到 26%。", "en": "Adjusted operating margin rose from 25% to 26%."}, {"s": "mid", "zh": "Q3 公告提及 Falcon Flex，但未確認可比較的 Flex 客戶 ARR 年增率。", "en": "The Q3 release discussed Falcon Flex, but did not establish comparable Flex-account ARR growth."}],
+  next:{"zh": ["Q4 期末 ARR 能否達 $6.712B，調整後 EPS 能否達 $0.36？", "在收購交割前，單體 FCF 率能否維持 30%？"], "en": ["Can Q4 ending ARR reach $6.712B and adjusted EPS reach $0.36?", "Can standalone FCF margin hold at 30% before closing?"]}
+};

@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['salesforce-fy2027q3-earnings']={
+  tk:"CRM",
+  g:["軟體"],
+  nm:{"zh": "Salesforce", "en": "Salesforce"},
+  q:"2026 Q3",
+  rev:"+13%",
+  t:"win",
+  opm:"36.4%",
+  eps:"$3.67",
+  eg:"non-GAAP",
+  fcf:"$1.466B",
+  fcfm:"12.6%",
+  pe:"—",
+  tone:"neu",
+  gd:1,
+  v:{"zh": "核心 EPS 超過前次指引，cRPO 年增維持 14%，但單季自由現金流仍年減 33%。", "en": "Core EPS exceeded prior guidance and cRPO growth held at 14%, while quarterly free cash flow fell 33% year over year."},
+  o:{"zh": "Q4 營收 $12.14–12.29B、年增 8–10%，調整後 EPS $3.39–3.41。FY27 營收上修至 $46.25–46.40B，中值上調 $75M；全年 FCF 年增指引維持約 4–5%。", "en": "Q4 guidance is $12.14–12.29B in sales, up 8–10%, and $3.39–3.41 in adjusted EPS. FY27 revenue guidance rose to $46.25–46.40B, a $75M midpoint increase. Full-year FCF growth guidance stayed at about 4–5%."},
+  watch:[{"s": "hit", "zh": "剔除投資利得後，核心 EPS $3.67 仍高於前次指引上限 $3.44。", "en": "Core EPS of $3.67 still exceeded the prior $3.44 ceiling after excluding investment gains."}, {"s": "hit", "zh": "cRPO 名目年增守在 14%，固定匯率增速由 14% 升到 15%。", "en": "Reported cRPO growth held at 14% and constant-currency growth rose from 14% to 15%."}, {"s": "hit", "zh": "扣除 Informatica 後，依公告金額估算營收約年增 8.8%，高於前季筆記所設約 8% 的門檻。", "en": "Revenue growth excluding Informatica was about 8.8% from reported figures, above the prior note’s roughly 8% threshold."}],
+  next:{"zh": ["Q4 核心 EPS 能否達 $3.39，營收是否至少達 $12.14B？", "全年 FCF 能否至少成長 4%，cRPO 名目年增能否維持兩位數？"], "en": ["Does Q4 core EPS reach $3.39 and revenue reach $12.14B?", "Can full-year FCF grow at least 4% and reported cRPO growth stay in double digits?"]}
+};

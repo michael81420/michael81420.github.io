@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['shopify-2026q3-earnings']={
+  tk:"SHOP",
+  g:["電商", "軟體"],
+  nm:{"zh": "Shopify", "en": "Shopify"},
+  q:"2026 Q3",
+  rev:"+32%",
+  t:"win",
+  opm:"15.2%",
+  eps:"$0.49",
+  eg:"non-GAAP",
+  fcf:"$816M",
+  fcfm:"21.8%",
+  pe:"—",
+  tone:"neu",
+  gd:null,
+  v:{"zh": "營收年增 32% 符合指引，費用率下降帶動營益率；自由現金流比較要留意商家融資重分類。", "en": "Revenue growth of 32% met guidance and a lower expense ratio lifted operating margin. Merchant financing reclassification affects cash flow comparisons."},
+  o:{"zh": "Q4 營收年增指引維持低 30% 區間；毛利金額年增高 20% 區間，營業費用率 29–30%，FCF 率預期與去年同期約 19% 相近。", "en": "Q4 sales guidance is for low-30s growth, gross profit growth in the high 20s, operating expenses of 29–30% of sales and FCF margin near the year-ago level of 19%."},
+  watch:[{"s": "hit", "zh": "營收年增 32%，符合低 30% 區間。", "en": "Revenue growth of 32% matched the low-30s guide."}, {"s": "mid", "zh": "商家方案維持約 78% 的營收占比，整體毛利率季比約持平、年比下降 1.3 個百分點。", "en": "Merchant Solutions held around 78% of revenue. Gross margin was broadly flat sequentially and down 1.3 points YoY."}, {"s": "hit", "zh": "GAAP EPS 從 $1.16 降到 $0.36。上季投資項目推高淨利，本季扣除投資與嵌入衍生品後淨利高於 GAAP 淨利。", "en": "GAAP EPS fell from $1.16 to $0.36. Investment items lifted Q2 net income, while Q3 net income excluding investments and the embedded derivative exceeded GAAP net income."}],
+  next:{"zh": ["Q4 營收是否至少年增 30%，營業費用率能否在 30% 以內？", "FCF 率能否維持約 19%，商家現金預支淨流出是否擴大？"], "en": ["Does Q4 revenue grow at least 30%, with an expense ratio of 30% or lower?", "Does reported FCF margin stay near 19%, and do merchant advance net outflows rise?"]}
+};

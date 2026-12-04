@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['cloudflare-2026q3-earnings']={
+  tk:"NET",
+  g:["軟體"],
+  nm:{"zh": "Cloudflare", "en": "Cloudflare"},
+  q:"2026 Q3",
+  rev:"+39%",
+  t:"win",
+  opm:"17.5%",
+  eps:"$0.38",
+  eg:"non-GAAP",
+  fcf:"$82.1M",
+  fcfm:"10.5%",
+  pe:"—",
+  tone:"neu",
+  gd:1,
+  v:{"zh": "營收增速升到 39%，調整後營益率回升，毛利率與現金轉換仍低於去年同期。", "en": "Revenue growth accelerated to 39% and adjusted operating margin recovered, while gross margin and cash conversion remained below year-ago levels."},
+  o:{"zh": "Q4 營收 $845–846M，調整後營業利益 $156–157M、調整後 EPS $0.43。全年營收由 $2.864–2.870B 上修至 $2.963–2.964B。", "en": "Q4 guidance calls for $845–846M revenue, $156–157M adjusted operating income and $0.43 adjusted EPS. FY revenue guidance rose to $2.963–2.964B from $2.864–2.870B."},
+  watch:[{"s": "fail", "zh": "調整後毛利率從 73.1% 降到 72.4%。", "en": "Adjusted gross margin fell from 73.1% to 72.4%."}, {"s": "hit", "zh": "營收年增實績 39%，超過約 31% 的前次指引。", "en": "Revenue growth of 39% exceeded the roughly 31% prior guide."}, {"s": "mid", "zh": "本次官方新聞稿未取得可比較的大客戶淨增。", "en": "Comparable large-customer net additions were unavailable in the release."}],
+  next:{"zh": ["Q4 營收能否達 $845M，調整後營業利益能否達 $156M？", "調整後毛利率能否回升到 73%，FCF 率能否維持兩位數？"], "en": ["Does Q4 revenue reach $845M and adjusted operating income reach $156M?", "Can adjusted gross margin recover to 73% and FCF margin hold in double digits?"]}
+};

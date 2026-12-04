@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['nvidia-fy2027q3-earnings']={
+  tk:"NVDA",
+  g:["半導體"],
+  nm:{"zh": "NVIDIA", "en": "NVIDIA"},
+  q:"2026 Q3",
+  rev:"+103%",
+  t:"win",
+  opm:"66.9%",
+  eps:"$2.68",
+  eg:"non-GAAP",
+  fcf:"$43.777B",
+  fcfm:"37.8%",
+  pe:"—",
+  tone:"bull",
+  gd:null,
+  v:{"zh": "營收與毛利率超過前次指引上限，現金轉換好轉，但 Q4 多一週且毛利率指引下滑。", "en": "Revenue and gross margin beat prior ceilings and cash conversion improved. Q4 gains an extra week, while gross-margin guidance steps down."},
+  o:{"zh": "Q4 營收約 $130B ±3%（$126.1–133.9B）；季增約 12%，按 14 週對 13 週換算的單週營收約增 4.2%。GAAP 與調整後毛利率皆指引 71–72%，未納入中國資料中心運算營收。", "en": "Q4 revenue guidance is $130B ±3% ($126.1–133.9B), implying about 12% sequential growth and about 4.2% growth per week on a 14- versus 13-week basis. Both gross-margin guides are 71–72%. The outlook assumes zero China Data Center compute revenue."},
+  watch:[{"s": "hit", "zh": "淨利與營運現金流差由 $35.6B 收窄到 $17.0B。", "en": "The net income–operating cash flow gap narrowed from $35.6B to $17.0B."}, {"s": "fail", "zh": "以期末應收款估算的收現天數由約 60 天續升至約 64 天。", "en": "Estimated DSO using ending receivables increased from about 60 to 64 days."}, {"s": "hit", "zh": "營收 $115.844B、調整後毛利率 74.9%，分別超過 $110.16B 與 74.5% 的指引上限。", "en": "Revenue of $115.844B and adjusted gross margin of 74.9% exceeded ceilings of $110.16B and 74.5%."}],
+  next:{"zh": ["Q4 營收是否達 $126.1B，調整後毛利率能否守住 71%？", "以 Q4 的實際天數估算，收現天數能否低於本季約 64 天？", "自由現金流率能否維持在 35% 以上？"], "en": ["Does Q4 revenue reach $126.1B and adjusted gross margin hold 71%?", "Using actual Q4 days, does estimated DSO fall below about 64 days?", "Does free cash flow margin stay above 35%?"]}
+};

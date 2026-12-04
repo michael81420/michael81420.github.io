@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['datadog-2026q3-earnings']={
+  tk:"DDOG",
+  g:["雲端", "軟體"],
+  nm:{"zh": "Datadog", "en": "Datadog"},
+  q:"2026 Q3",
+  rev:"+35%",
+  t:"win",
+  opm:"28%",
+  eps:"$0.81",
+  eg:"non-GAAP",
+  fcf:"$250.6M",
+  fcfm:"20.9%",
+  pe:"—",
+  tone:"neu",
+  gd:1,
+  v:{"zh": "營收超過前次指引，調整後營益率升至 28%，但自由現金流率低於上季與去年同期。", "en": "Revenue beat prior guidance and adjusted operating margin rose to 28%, while free cash flow margin fell against both comparison quarters."},
+  o:{"zh": "Q4 營收 $1.19–1.20B、調整後營業利益 $280–290M、調整後 EPS $0.69–0.71。全年營收上修至 $4.515–4.525B，原 $4.45–4.47B。", "en": "Q4 guidance is $1.19–1.20B in sales, $280–290M in adjusted operating income and $0.69–0.71 in adjusted EPS. FY revenue guidance rose to $4.515–4.525B from $4.45–4.47B."},
+  watch:[{"s": "hit", "zh": "本季營收 $1.197B，超過前次中值 $1.140B。", "en": "Revenue of $1.197B beat the prior $1.140B midpoint."}, {"s": "mid", "zh": "新聞稿無法確認排除最大客戶後是否連六季加速。", "en": "The release did not establish six consecutive quarters of acceleration excluding the largest customer."}, {"s": "hit", "zh": "調整後營益率超過 23% 門檻，達 28%。", "en": "Adjusted operating margin exceeded the 23% threshold at 28%."}],
+  next:{"zh": ["Q4 營收能否站上 $1.20B，調整後 EPS 能否達 $0.69？", "自由現金流率能否回到 24%？"], "en": ["Can Q4 sales exceed $1.20B and adjusted EPS reach $0.69?", "Can FCF margin return to 24%?"]}
+};

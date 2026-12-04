@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['amd-2026q3-earnings']={
+  tk:"AMD",
+  g:["半導體"],
+  nm:{"zh": "AMD", "en": "AMD"},
+  q:"2026 Q3",
+  rev:"+45%",
+  t:"win",
+  opm:"29%",
+  eps:"$2.09",
+  eg:"non-GAAP",
+  fcf:"$554M",
+  fcfm:"4.1%",
+  pe:"—",
+  tone:"neu",
+  gd:null,
+  v:{"zh": "資料中心帶動營收突破指引，但庫存與應收款吸收現金，自由現金流率跌到 4.1%。", "en": "Data Center lifted sales above guidance, while inventories and receivables absorbed cash and free cash flow margin fell to 4.1%."},
+  o:{"zh": "Q4 營收約 $17.0B ±3%（$16.49–17.51B），中值年增約 66%、季增約 27%；調整後毛利率約 55%，較 Q3 少 1 個百分點。管理層預期 Helios 和 Venice 擴產推升出貨。", "en": "Q4 revenue guidance is $17.0B ±3% ($16.49–17.51B), about +66% YoY and +27% QoQ at midpoint. Adjusted gross margin guidance is about 55%, one point below Q3. Management expects higher shipments as Helios and Venice production scales."},
+  watch:[{"s": "hit", "zh": "營收超過前次 $13.30B 上限，調整後毛利率達 56% 指引。", "en": "Revenue exceeded the $13.30B ceiling, and adjusted gross margin met the 56% guide."}, {"s": "mid", "zh": "前季要看 Q4 Helios／MI400 出貨。MI450 已上市，Q4 實際出貨量仍待驗證。", "en": "The prior note asked for Q4 Helios/MI400 shipments. MI450 launched, and Q4 shipment volumes remain to be verified."}, {"s": "hit", "zh": "GAAP 與調整後營益率差由 10 個百分點縮窄至 8 個百分點。", "en": "The reported GAAP-to-adjusted operating margin gap narrowed from 10 to 8 points."}],
+  next:{"zh": ["Q4 營收能否至少達 $16.49B，調整後毛利率能否守住 55%？", "FCF 率能否回到 10% 以上？用庫存、應收款和現金流交叉驗證。", "資料中心營收能否較 $8.546B 再季增至少 20%？"], "en": ["Can Q4 revenue reach $16.49B and adjusted gross margin hold 55%?", "Can FCF margin recover above 10%? Cross-check inventory, receivables and cash flow.", "Can Data Center revenue grow at least 20% sequentially from $8.546B?"]}
+};

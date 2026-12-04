@@ -1,0 +1,20 @@
+(window.EARN=window.EARN||{})['snowflake-fy2027q3-earnings']={
+  tk:"SNOW",
+  g:["雲端", "軟體"],
+  nm:{"zh": "Snowflake", "en": "Snowflake"},
+  q:"2026 Q3",
+  rev:"+43%",
+  t:"win",
+  opm:"16.6%",
+  eps:"$0.57",
+  eg:"non-GAAP",
+  fcf:"$165.8M",
+  fcfm:"9.6%",
+  pe:"—",
+  tone:"bull",
+  gd:1,
+  v:{"zh": "產品營收年增加速到 45%，全年指引上修。自由現金流率回升至 9.6%，調整後才超過 10%。", "en": "Product growth accelerated to 45% and full-year guidance rose. Free cash flow margin recovered to 9.6% and cleared 10% on the adjusted basis."},
+  o:{"zh": "Q4 產品營收 $1.719–1.724B，年增 40–41%；調整後營益率指引 15.5%。全年產品營收上修至 $6.232B，原 $6.070B；全年調整後 FCF 率維持 23%。", "en": "Q4 product revenue guidance is $1.719–1.724B, up 40–41%, with an adjusted operating margin of 15.5%. Full-year product revenue guidance rose to $6.232B from $6.070B, and adjusted FCF margin guidance stayed at 23%."},
+  watch:[{"s": "hit", "zh": "產品營收 $1.682B，超過前次指引上限 $1.593B。", "en": "Product revenue of $1.682B beat the $1.593B prior ceiling."}, {"s": "hit", "zh": "調整後營益率 16.6%，高於 15.5% 門檻。", "en": "Adjusted operating margin of 16.6% exceeded 15.5%."}, {"s": "fail", "zh": "未加回薪資稅的 FCF 率為 9.6%，尚未達 10%；調整後為 10.5%。", "en": "FCF margin before the payroll-tax addback was 9.6%, below 10%. Adjusted FCF margin was 10.5%."}],
+  next:{"zh": ["Q4 產品營收能否達 $1.719B，調整後營益率能否守住 15.5%？", "未加回薪資稅的 FCF 率是否能達 10%，RPO 年增能否守住 20%？"], "en": ["Can Q4 product revenue reach $1.719B and adjusted operating margin hold at 15.5%?", "Can FCF margin before payroll-tax adjustments reach 10% and RPO growth hold at 20%?"]}
+};
