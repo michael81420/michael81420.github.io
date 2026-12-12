@@ -10,6 +10,7 @@
    只有知道網址的人看得到（純靜態站無法真正上鎖）。
    發佈時：刪掉這裡的 draft:1 即可，index 兩張卡片照常先寫好；sitemap 兩行仍要手動補。 */
 var POSTS=[
+  {slug:'gooaye-ep722-stocks', d:'2026-12-12', cat:'股癌podcast分析', zh:'股癌 EP722 · 個股觀點整理', en:'Gooaye EP722 · Stock Notes'},
   {slug:'gooaye-ep721-stocks', d:'2026-12-12', cat:'股癌podcast分析', zh:'股癌 EP721 · 個股觀點整理', en:'Gooaye EP721 · Stock Notes'},
   {slug:'gooaye-ep720-stocks', d:'2026-12-06', cat:'股癌podcast分析', zh:'股癌 EP720 · 個股觀點整理', en:'Gooaye EP720 · Stock Notes'},
   {slug:'gooaye-ep719-stocks', d:'2026-12-04', cat:'股癌podcast分析', zh:'股癌 EP719 · 個股觀點整理', en:'Gooaye EP719 · Stock Notes'},
